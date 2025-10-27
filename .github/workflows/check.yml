@@ -50,7 +50,7 @@ jobs:
         env:
           ARGV: -vv
           COV_REPORT: html xml
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: coverage-html-${{ matrix.name }}-${{ matrix.system }}
           path: tests/coverage-html
